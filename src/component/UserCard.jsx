@@ -1,4 +1,5 @@
 import { memo } from "react";
+import { Github, ExternalLink } from "lucide-react";
 
 const UserCard = memo(({ user, onClick }) => {
   return (

@@ -1,5 +1,6 @@
 import { memo } from "react";
-import { Users, LoaderIcon } from "lucide-react";
+import { Users, LoaderIcon, AlertCircle } from "lucide-react";
+import UserCard from "./UserCard";
 
 const UserList = memo(({ users, onUserClick, isLoading, error }) => {
   if (error) {
@@ -29,7 +30,7 @@ const UserList = memo(({ users, onUserClick, isLoading, error }) => {
       ))}
       {isLoading && (
         <div className="flex justify-center py-8">
-          <Loader className="w-8 h-8 animate-spin text-blue-500" />
+          <LoaderIcon className="w-8 h-8 animate-spin text-blue-500" />
         </div>
       )}
     </div>
