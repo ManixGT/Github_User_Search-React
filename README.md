@@ -68,10 +68,10 @@ src/
 3. Run the app:
 
    ```bash
-   npm start
+   npm run dev
    ```
 
-4. Open in browser: [http://localhost:3000](http://localhost:3000)
+4. Open in browser: [http://localhost:5173]
 
 ---
 
