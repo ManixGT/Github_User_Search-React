@@ -1,3 +1,6 @@
+import { useState, memo, useEffect } from "react";
+import { Loader } from "lucide-react";
+
 const UserModal = memo(({ user, onClose }) => {
   const [userDetails, setUserDetails] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -111,3 +114,5 @@ const UserModal = memo(({ user, onClose }) => {
     </div>
   );
 });
+
+export default UserModal

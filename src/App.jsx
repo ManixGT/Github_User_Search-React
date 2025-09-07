@@ -5,6 +5,7 @@ import { useState, useEffect, useMemo } from "react";
 import useInfiniteScroll from "./hooks/useInfiniteScroller";
 import UserList from "./component/UserList";
 import SearchInput from "./component/SearchInput";
+import UserModal from "./component/UserModal";
 
 const App = () => {
   const [searchQuery, setSearchQuery] = useLocalStorage('github-search-query', '');
